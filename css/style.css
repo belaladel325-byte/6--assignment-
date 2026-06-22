@@ -1,0 +1,672 @@
+body{
+  font-family: "Chakra Petch", sans-serif;
+  position: relative;
+}
+*::selection{
+    background-color: #cbfe1c;
+    color: black;
+}
+
+.page-hover:hover{
+    background-color: #cbfe1c;
+    color: black;
+    border: #cbfe1c solid 3px;
+}
+.nav-sec1{
+  position: fixed;
+  left: 0;
+  right: 0;
+  z-index: 40 !important; 
+}
+.messege-sec1 i:hover {
+  color: #cbfe1c !important;
+}
+.nav-item a:hover{
+  color: #cbfe1c !important;
+}
+.page-hover2:hover{
+    background-color: #cbfe1c;
+    color: black;
+    border: #cbfe1c solid 3px;
+}
+.first-con{
+  background: url(../images/hero-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  background-attachment: fixed;
+}
+.first-con::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(5, 5, 5, 0.9);
+  opacity: 1.1;
+}
+.first-con *{
+  z-index: 5;
+}
+.sign-btn{
+  background-color: #cbfe1c;
+  color: black;
+  font-weight: 700;
+  padding: 8px 24px;
+}
+.game-icon1{
+  margin-right: 0.5rem;
+}
+.btn-special{
+  margin: 0 50px 0 10px;
+}
+.btn-special-ces1{
+  padding: 1rem 2rem;
+  margin-left: 30px;
+  border: none;
+}
+.btn-special-ces2{
+  padding: 1rem 2rem;
+  border: #cbfe1c solid 3px;
+  background-color: rgba(0, 0, 0, 0);
+  color: #cbfe1c;
+}
+.sec1-header{
+  font-family: "Days One", sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  padding: 0 0 10px 30px;
+  color: #fff;
+  text-align: left;
+}
+.pragh-sec1{
+  padding: 0 0 20px 30px;
+    color: #fff;
+}
+.first-con{
+  padding: 0;
+}
+.sec1-con{
+  height: 90%;
+  padding-top: 100px;
+}
+.sec1-img{
+  width: 90%;
+}
+.sec1-img img{
+  border: #cbfe1c solid 4px;
+  border-radius: 15px;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+.icon-before{
+  top: 94%;
+  left: 60px;
+  border-radius: 10px;
+  width: 29%;
+  height: 23%; 
+  border: solid 1px #99a1af;
+}
+.icon-before h2{
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+.icon-before p{
+  font-size: 12px;
+  margin: 0;
+  font-weight: 400;
+  color: #99a1af;
+}
+.icon-con1-sec1{
+  margin-left: 10px;
+}
+.sec2-header {
+  padding: 6rem 0 3rem;
+}
+.sec2-header p{
+  font-weight: 700;
+  color: #cbfe1c;
+}
+.sec2-header h1{
+  font-family: "Days One", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  color: #fff;
+}
+.carousel-sec2-con{
+  height: 50%;
+}
+.btn-sec2-next, .btn-sec2-Previous{
+  position: static;
+  margin: 0 8px;
+  padding: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: #343e4f solid 3px;
+}
+.btn-sec2-next:hover, .btn-sec2-Previous:hover{
+  border: #cbfe1c 3px solid;
+}
+.btn-sec2-carousel{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 45px;
+}
+.sec2-imgs-car img{
+  width: 100%;
+  height: 280px;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: all 0.5s;
+}
+.carous-img1:hover img{
+  transform: scale(1.1);
+}
+.sec2-imgs-car{
+  text-align: center;
+}
+.img-games-sec2{
+  display: inline-block;
+  width: 30%;
+  margin: 0 15px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+.adven-ces2{
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #1f2631c3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 5px;
+  gap: 0.5rem;
+  padding: 3px 8px;
+  border-radius: 15px;
+  transition: all 0.3s;
+  transform: translateY(-150%);
+}
+.adven-ces2 p, .multi-ces2 p{
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+.multi-ces2{
+  position: absolute;
+  top: 10px;
+  left: 128px;
+  background-color: #1f2631c3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 5px;
+  padding: 3px 8px;
+  border-radius: 15px;
+  transition: all 0.3s;
+  transform: translateY(-150%);
+}
+.icon-img-sec2{
+  font-size: 12px;
+}
+.des-img-sec2 h3{
+  font-size: 18px;
+  font-weight: 700;
+}
+.des-img-sec2{
+  position: absolute;
+  bottom: 20px;
+  left: 25px;
+  transform: translateY(170%);
+  transition: all 0.3s;
+}
+.ad-mul-sec1{
+  position: absolute;
+  background-image: linear-gradient(to top, #c9fe1c9b 10%, #ff020200 50%);
+  opacity: 0.4;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 15px;
+  opacity: 0;
+  transition: all 0.3s;
+}
+  .ad-mul-sec1:hover{
+    opacity: 1;
+  }
+  .ad-mul-sec1:hover .adven-ces2, .ad-mul-sec1:hover .multi-ces2,
+  .ad-mul-sec1:hover .des-img-sec2
+  {
+    transform: translate(0);
+  }
+.container-sec3{
+  background-color: black;
+}
+.sec2-header h2{
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+}
+.card1-sec3{
+  height: 290px;
+  border-radius: 15px;
+  background-color: #1a1a1a;
+  overflow: hidden;
+}
+.card1-sec3 h1{
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Days One", sans-serif;
+}
+.icon-sec3{
+  background-color: #272e38;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  color: #cbfe1c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  transition: all 0.3s;
+}
+.card1-sec3 img{
+  border-radius: 15px;
+  object-fit: cover;
+}
+.card1-sec3:hover .icon-sec3{
+  background-color: #cbfe1c;
+  color: black;
+}
+.hover-card-sec3{
+  border: solid 1px rgb(36, 36, 36);
+  transition: all 0.3s;
+  position: relative;
+}
+.hover-card-sec3:hover{
+  border: #cbfe1c solid 1px;
+}
+.triangle-card3{
+  position: absolute;
+  top: -40px;
+  left: -30px;
+	border-top: 20px solid transparent;
+	border-right: 20px solid #cbfe1c;
+	border-bottom: 20px solid transparent;
+  transform: rotate(45deg);
+  transition: all 0.3s;
+}
+.triangle2-card3{
+  position: absolute;
+  bottom: -40px;
+  right: -30px;
+	border-top: 20px solid transparent;
+	border-right: 20px solid #cbfe1c;
+	border-bottom: 20px solid transparent;
+  transform: rotate(225deg);
+  transition: all 0.3s;
+}
+.card1-sec3:hover .triangle2-card3{
+  bottom: 5px;
+  right: 14px;
+}
+.card1-sec3:hover .triangle-card3{
+  top: 5px;
+  left: 14px;
+}
+
+
+
+
+.container-sec4{
+  height: 60vh;
+  background-color: black;
+  overflow: hidden;
+}
+.con-sec4{
+  width: 100%;
+  height: 45vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  row-gap: 15px;
+  flex-direction: column;
+  background-image: radial-gradient(#cbfe1c 5%, black 75%);
+}
+.imgs1-sec4, .imgs2-sec4{
+  display: flex;
+  gap: 15px;
+  flex-flow: nowrap;
+}
+.imgs1-sec4 img{
+  width: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  position: relative;
+  animation: moveSec4 15s linear infinite;
+}
+.imgs2-sec4 img{
+  width: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  position: relative;
+  animation: moveSec5 15s linear infinite;
+}
+@keyframes moveSec4 {
+  0%{
+    transform: translateX(0);
+  }
+  100%{
+    transform: translateX(-450%);
+  }
+}
+.line-style1{
+  width: 40%;
+  height: 2px;
+  background-color: black;
+  background-image: radial-gradient(#cbfe1c 25%, black 95%);
+  box-shadow: 0 0 10px #cbfe1c;
+  margin: 40px auto 0;
+}
+
+
+
+@keyframes moveSec5 {
+  0%{
+    transform: translateX(0);
+  }
+  100%{
+    transform: translateX(450%);
+  }
+}
+
+
+
+
+.sec5-header h4{
+  font-size: 20px;
+  font-weight: 400;
+  color: #99a1af;
+}
+.sec5-header{
+  padding: 1rem 0;
+}
+.imgcard-sec5{
+  width: 23%;
+  position: relative;
+  height: 330px;
+  
+}
+.imgcard-sec5 img{
+  border-radius: 15px;
+  object-fit: cover;
+  height: 100%;
+
+}
+.all-imgs-sec5{
+  row-gap: 35px;
+  margin-top: 35px;
+  }
+  .desc-img-sec5{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px 25px 20px;
+    top: 0;
+    border-radius: 15px;
+    display: flex;
+    align-items: start;
+    justify-content: end;
+    flex-direction: column;
+
+  }
+  .bg-gray-sec5{
+  -webkit-backdrop-filter: grayscale(100%);
+  backdrop-filter: grayscale(100%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: all 0.8s;
+  }
+.imgcard-sec5:hover .bg-gray-sec5{
+bottom: 100%;
+}
+.imgcard-sec5:hover .desc-img-sec5 p,
+.imgcard-sec5:hover::before{
+  color: #cbfe1c;
+}
+.desc-img-sec5 h1{
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  font-family: "Days One", sans-serif;
+}
+.desc-img-sec5 p{
+  font-size: 14px;
+  color: aliceblue;
+  font-weight: 400;
+  padding: 0;
+  margin: 0;
+  transition: all 0.3s;
+}
+.desc-img-sec5 span{
+  font-size: 12px;
+  color: #cfcfcf;
+  font-weight: 400;
+  padding: 0;
+  margin: 0;
+}
+.imgb1-sec5::before,
+.imgb8-sec5::before,
+.imgb7-sec5::before,
+.imgb6-sec5::before,
+.imgb5-sec5::before,
+.imgb4-sec5::before,
+.imgb3-sec5::before,
+.imgb2-sec5::before{
+  position: absolute;
+  bottom: 50px;
+  right: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  transform: rotate(90deg);
+  transition: all 0.3s;
+}
+.imgb1-sec5::before{
+  content: "PHANTOM";
+}
+.imgb2-sec5::before{
+  content: "NOVA";
+}
+.imgb3-sec5::before{
+  content: "VIPER";
+}
+.imgb4-sec5::before{
+  content: "SAGA";
+}
+.imgb5-sec5::before{
+  content: "STORM";
+}
+.imgb6-sec5::before{
+  content: "TITAN";
+}
+.imgb7-sec5::before{
+  content: "PHOENIX";
+}
+.imgb8-sec5::before{
+  content: "GHOST";
+}
+.container-6{
+  background-color: #0f1625;
+}
+.icon-sec6{
+  background-color: #cbfe1c;
+  padding: 20px 17px;
+  border-radius: 50%;
+}
+.card-sec6{
+  background-color: #1e2939;
+  border-radius: 15px;
+}
+.card-sec6 h5{
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Days One", sans-serif;
+}
+.last-card-sec6 h5{
+  font-size: 24px;
+  font-weight: 700;
+  font-family: "Days One", sans-serif;
+}
+.desc-6 p{
+color: #99a1af;
+}
+.last-card-sec6{
+background-image: linear-gradient(to left, #45ff359b 10%, #cbfe1c 70%);
+border-radius: 15px;
+}
+.icon-sec6-h{
+  background-color: black;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.icon-sec6-h:hover{
+  cursor: pointer;
+  background-color: rgb(44, 44, 44);
+}
+.form-sec6{
+  background-color: #1e2939;
+  border-radius: 15px;
+  padding: 20px;
+}
+.form-sec6 h1{
+  font-size: 24px;
+  font-weight: 700;
+  font-family: "Days One", sans-serif;
+  margin-bottom: 25px;
+  color: #fff;
+}
+.form-label{
+  font-size: 14px;
+  font-weight: 700;
+  color: #d3d3d3;
+}
+.text-area-sec6{
+  resize: none;
+  height: 150px;
+  
+}
+.form-sec6 input,
+.form-sec6 textarea,
+.form-sec6 select{
+  background-color: #364153;
+  padding: 12px;
+  border: 2px solid #525f73;
+  border-radius: 10px;
+}
+.form-sec6 input:focus,
+.form-sec6 textarea:focus,
+.form-sec6 select:focus{
+  border: 2px solid #cbfe1c;
+  box-shadow: 0 0 0px;
+  background-color: #364153;
+}
+.form-sec6 input:hover,
+.form-sec6 textarea:hover,
+.form-sec6 select:hover{
+  background-color: #364153;
+}
+.form-sec6 input::placeholder{
+  color: #a0a0a0;
+}
+.check-sec6{
+  font-size: 14px;
+  color: #a0a0a0;
+}
+.checkbox-sec6{
+  padding: 8px !important;
+  border-radius: 2px;
+  background-color: #fff;
+}
+.btn-sec6{
+  padding-bottom: 30px;
+  border-bottom: 1px solid #525f73;
+}
+.form-select{
+  background-color: #364153;
+  color: #a0a0a0;
+}
+.sign-btn:hover{
+  background-color: #aedb1a;
+  color: black;
+}
+.last-sec-sec6 span{
+  font-size: 24px;
+  font-weight: 700;
+  color: #cbfe1c;
+}
+.last-sec-sec6 p{
+  font-size: 14px;
+  font-weight: 400;
+  color: #99a1af;
+}
+.sp-after::before {
+  content: "<";
+  font-size: 24px;
+  font-weight: 700;
+  color: #cbfe1c;
+  margin-left: 5px;
+}
+.left-sec6{
+  margin-right: 30px;
+}
+.linkes-sec7 i{
+  color: #99a1af;
+}
+.linkes-sec7 i:hover{
+  color: #cbfe1c;
+}
+.header-sec7{
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Days One", sans-serif;
+  margin-bottom: 15px;
+}
+.container-7 a{
+  text-decoration: none;
+  color: #99a1af;
+  margin-top: 5px;
+}
+.container-7 a:hover{
+  color: #cbfe1c;
+}
+.con-link7{
+  border-bottom: 1px solid #363f4c;
+  padding-bottom: 20px;
+}
+.text-s-sec7 {
+  color: #99a1af;
+}
+
+
+
+
+
+
